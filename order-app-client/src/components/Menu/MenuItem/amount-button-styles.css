@@ -1,0 +1,27 @@
+.amount_btn_container {
+  display: flex;
+  align-items: center;
+  width: 50px;
+  justify-content: center;
+  border-radius: 100px;
+  padding: 0.3rem;
+  cursor: pointer;
+  font-size: 0.6rem;
+  background: #000;
+  color: #fff;
+}
+.btnAddRemove {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+.btnAddRemove span {
+  font-size: 10px;
+}
+.btnAdd {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}

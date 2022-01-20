@@ -1,0 +1,19 @@
+.btnOrders {
+  width: 50px;
+  height: 50px;
+  background: #000;
+  color: #fff;
+  border-radius: 15px;
+  transform: rotate(45deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 6.5rem;
+  cursor: pointer;
+  right: 1rem;
+}
+
+.btnOrders svg {
+  transform: rotate(-45deg);
+}

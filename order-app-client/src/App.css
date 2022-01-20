@@ -1,0 +1,24 @@
+@import '~antd/dist/antd.css';
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  width: 95%;
+}
+
+* {
+  margin: 0;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+button {
+  font-family: 'Montserrat', sans-serif;
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f8f8f8;
+}

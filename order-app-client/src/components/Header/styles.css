@@ -1,0 +1,12 @@
+header {
+  padding: 0.5rem 0 0 0;
+  margin-bottom: 30px;
+}
+
+.header-content_logo {
+  cursor: pointer;
+  min-width: fit-content;
+}
+.header-content_logo img {
+  width: 6.5rem;
+}

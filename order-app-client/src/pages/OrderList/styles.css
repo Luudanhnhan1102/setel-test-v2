@@ -1,0 +1,21 @@
+.order-item {
+  display: block;
+  align-items: flex-start;
+}
+
+.order-item-image {
+  width: 28px;
+  height: 28px;
+  border-radius: 2px;
+  object-fit: cover;
+  margin: 2px 5px 2px 0px;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+}
+
+.info {
+  margin-bottom: 0px;
+}

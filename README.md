@@ -10,3 +10,7 @@
 <div> If you run <b>docker-compose down</b> to shut containers off <br />
  then next time you just need to run <b>docker-compose up -d </b>
 </div>
+
+<div>
+<b>API docs: http://localhost:8000/api</b>
+</div>

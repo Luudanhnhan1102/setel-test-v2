@@ -21,7 +21,7 @@ RUN npm run build
 # Production
 FROM nginx:stable-alpine
 
-COPY --from=builder /usr/src/order-app-client /app/
+COPY --from=builder /usr/src/order-app-client/build /app/
 
 EXPOSE 80
 

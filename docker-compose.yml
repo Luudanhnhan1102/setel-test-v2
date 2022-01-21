@@ -39,4 +39,6 @@ services:
       context: './order-app-client'
       dockerfile: Dockerfile
     ports:
-      - '3000:3000'
+      - '3000:80'
+    volumes:
+      - ./order-app-client/deploy/nginx.conf:/etc/nginx/nginx.conf

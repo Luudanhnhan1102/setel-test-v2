@@ -1,5 +1,5 @@
 # base image
-FROM node:16-alpine
+FROM node:16-alpine as builder
 
 # cd & create `order-app-client` folder in container
 WORKDIR /usr/src/order-app-client
@@ -16,6 +16,13 @@ COPY . .
 # expose port of container
 EXPOSE 3000
 
-# command to run code in container
-CMD ["npm", "start"]
+RUN npm run build
 
+# Production
+FROM nginx:stable-alpine
+
+COPY --from=builder /usr/src/order-app-client /app/
+
+EXPOSE 80
+
+CMD ["nginx", "-g", "daemon off;"]
